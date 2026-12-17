@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+root=$(CDPATH='' cd -- "$(dirname "$0")" && pwd)
+python="$root/.venv/bin/python"
+if [ ! -x "$python" ]; then
+  echo "Run $root/setup.sh first. For local files only, add --local-only." >&2
+  exit 1
+fi
+exec "$python" -B -E -s "$root/scripts/prepare.py" "$@"

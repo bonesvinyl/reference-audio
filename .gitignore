@@ -1,0 +1,26 @@
+# Local setup and generated analyses
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+References/
+analysis.json
+*.wav
+*.mp3
+*.flac
+*.aac
+*.m4a
+*.ogg
+*.opus
+*.aif*
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.mid
+*.als
+*.tempu
+*.part
+cookies*.txt

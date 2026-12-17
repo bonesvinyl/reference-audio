@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reference Audio"
+  short_description: "Turn a YouTube link or recording into a DAW reference"
+  default_prompt: "Use $reference-audio to prepare this track as a DAW reference and estimate tempo, key, and loudness."
